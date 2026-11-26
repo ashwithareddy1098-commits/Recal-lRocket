@@ -1,0 +1,16 @@
+{
+  "name": "recallrocket-memorymint",
+  "version": "2.0.0",
+  "description": "RecallRocket: SM-2 Spaced Repetition Flashcard Web App with Streak Arena, Cohort Leaderboard, Retention Curve, AI Card Generator, Audio Playback & Anki/CSV Import-Export",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
